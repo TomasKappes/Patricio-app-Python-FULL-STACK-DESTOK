@@ -1,9 +1,9 @@
 🧾 Patricio – Asistente Financiero con IA
-💡 Descripción
+ Descripción:
 
 Patricio es una aplicación de escritorio creada en Python con PyQt6, que funciona como un asesor financiero personal. Permite gestionar ingresos, analizar gastos y recibir consultas económicas inteligentes mediante OpenAI. También genera gráficos visuales para ayudarte a planificar tu presupuesto.
 
-🛠 Tecnologías
+ Tecnologías
 
 Python  – Lenguaje principal.
 
@@ -15,11 +15,9 @@ OpenAI API – Consultas financieras automatizadas.
 
 Matplotlib – Gráficos de barras y circulares.
 
-PyInstaller – Para crear el ejecutable .exe.
+Cómo funciona:
 
-🚀 Cómo funciona
-
-Ejecutar el archivo .exe.
+Iniciamos login.py
 
 Registrar un usuario nuevo si es necesario.
 
@@ -33,7 +31,7 @@ Acceder al chat de Patricio para consultas económicas.
 
 Usar el registrador de sueldo para visualizar tus gastos en gráficos.
 
-🔑 Funcionalidades
+ Funcionalidades
 
 ✅ Registro y login de usuarios con validación en SQLite.
 
